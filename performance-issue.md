@@ -156,7 +156,7 @@ select id,classId from student s where s.name = 'name' and s.age>10 order by cla
 ```
 **4. 尽量使用覆盖索引（只访问索引的查询（索引列和查询列），减少select*的使用，但使用了也能用上索引extra：using where只查询索引列extra：using where，using index）**<br/>
 **5. mysql在使用不等于（！=或者<>）的时候无法使用索引会导致索引失效**<br/>
-**6. is null和is not null也无法使用索引（一般要有默认值，不要没有就是null）**<br/>
+**6. is null和is not null也无法使用索引（一般要有默认值，不要没有就是null）×测试过可以使用索引**<br/>
 **7. like以通配符开头的（'%abc...'）mysql索引失效变成全表扫描但是'abc%'可以.**<br/>
 `%like加右边`<br/>
 `解决'%abc..%索引失效问题？用覆盖索引建的索引和查的字段必须至少不多，多一个就失效，建一个index_name_age'`
