@@ -118,4 +118,6 @@ SET i = i + 2000;
 INSERT INTO student1(ID,NAME) (select * from student where id>= 
 (select id from student order by id limit 2000000,1) order by id limit 2000);
 ```
-`问题：如果正在插入数据，trigger怎么知道你是在插入数据，自增长的好判断，如果是uuid怎么判断，可不可以等待本次锁表结束之后进行trigger，看一下trigger的实现原理，看一下等待的原理`
+`问题：如果正在插入数据，trigger怎么知道你是在插入数据，自增长的好判断，如果是uuid怎么判断，可不可以等待本次锁表结束之后进行trigger，看一下trigger的实现原理，看一下等待的原理`<br/>
+### 9. index status<br/>
+`rename inde的时候实际上的index会重新指向新name，但是实际上 mysql.`innodb_index_stats`并不会变这时候当Awakening up的时候Awakening的是以前的index，这时候就会报Awakening up的index不存在，所以改name要analytis一下`
