@@ -124,3 +124,10 @@ INSERT INTO student1(ID,NAME) (select * from student where id>=
 ### 10. 建表<br/>
 有经验的DBA建表的时候，觉得哪张表会很大，会提前加上多个不用的字段，并且类型是多样的，这样以后就不用加列只需要rename.<br/>
 还有一种就是将列变成行的形式<br/>
+
+### 11.delete语句有别名<br/>
+```sql
+delect t1 from table t1 where
+delect from t1 using table as t1 where 
+```
+如果有两张表只删除一张表就只用一张表的别名<br/>
