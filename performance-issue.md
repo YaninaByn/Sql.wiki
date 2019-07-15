@@ -114,6 +114,7 @@ https://www.jb51.net/article/51635.htm<br/>
 * 服务器硬件性能的瓶颈：top,free, iostat和vmstat来查看系统的性能状态<br/>
 
 ### 四.Explain执行计划
+https://www.cnblogs.com/yycc/p/7338894.html
 SELECT, DELETE, INSERT, REPLACE, UPDATE.<br/>
 **1.作用**<br/>
 `表的读取顺序`<br/>
